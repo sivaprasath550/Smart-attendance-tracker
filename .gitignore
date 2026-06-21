@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files (NEVER commit these)
+.env
+.env.local
+.env.production
+**/.env
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# Python
+python_service/venv/
+python_service/__pycache__/
+python_service/**/__pycache__/
+python_service/*.pyc
+python_service/models/*.pkl
+python_service/known_faces/*
+!python_service/known_faces/.gitkeep
+
+# Uploads (face images + reports)
+backend/uploads/faces/*
+backend/uploads/reports/*
+!backend/uploads/faces/.gitkeep
+!backend/uploads/reports/.gitkeep
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Coverage
+coverage/
